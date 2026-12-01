@@ -6,7 +6,7 @@ def connect():
     db = pymysql.connect(
         host="localhost",
         user="root",
-        password="yjw715901",
+        password="",
         db="PROJECT"
     )
 
