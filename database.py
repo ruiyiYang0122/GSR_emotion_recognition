@@ -31,7 +31,7 @@ def connect():
 
 def insert(id, data):
     #db = pymysql.connect("localhost", "root", "yjw715901", "PROJECT")
-    db = pymysql.connect(host="localhost", user="root", password="yjw715901", database="PROJECT")
+    db = pymysql.connect(host="localhost", user="root", password="", database="PROJECT")
     # 使用cursor()方法获取操作游标
     cursor = db.cursor()
     # SQL 插入语句
