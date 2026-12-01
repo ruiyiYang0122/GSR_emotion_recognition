@@ -47,31 +47,3 @@ def insert(id, data):
         db.rollback()
     finally:
         db.close()
-
-# def insert(id, data):
-#     try:
-#         db = pymysql.connect(
-#             host="localhost",
-#             user="root",
-#             password="yjw715901",
-#             database="PROJECT",
-#             autocommit=False  # 明确关闭自动提交
-#         )
-#         cursor = db.cursor()
-#
-#         # 使用参数化查询
-#         sql = "INSERT INTO EMOTION(id, LIST) VALUES(%s, %s)"
-#         affected = cursor.execute(sql, (id, data))
-#
-#         if affected == 1:
-#             db.commit()
-#             print(f"成功插入记录ID: {id}")
-#         else:
-#             db.rollback()
-#             print(f"插入失败，影响行数: {affected}")
-#
-#     except pymysql.Error as e:
-#         print(f"数据库操作失败: {e.args[1]}")  # 打印错误信息
-#         db.rollback() if 'db' in locals() else None
-#     finally:
-#         db.close() if 'db' in locals() else None
